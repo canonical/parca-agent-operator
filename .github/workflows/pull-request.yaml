@@ -23,7 +23,7 @@ concurrency:
 jobs:
   pull-request:
     name: PR
-    uses: canonical/observability/.github/workflows/charm-pull-request.yaml@v2
+    uses: canonical/observability/.github/workflows/charm-pull-request.yaml@3d26280b6210c7d8f2da9d0b3b7973cbeab0445e # v2
     secrets: inherit
     with:
       provider: machine
