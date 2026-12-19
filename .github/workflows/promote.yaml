@@ -14,7 +14,7 @@ on:
 jobs:
   promote:
     name: Promote
-    uses: canonical/observability/.github/workflows/charm-promote.yaml@v2
+    uses: canonical/observability/.github/workflows/charm-promote.yaml@0d602d453cd33347a3c55d1956f68de3b4e03987 # v2
     with:
       promotion: ${{ github.event.inputs.promotion }}
     secrets: inherit
